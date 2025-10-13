@@ -12,9 +12,9 @@ The focus is on analyzing their convergence behavior, efficiency, and suitabilit
 
 ---
 
-## 🛠️ My Contribution
-This was a **collaborative project**. My part included:
-- Implementing the **Crossover algorithm** for GA.  
+## Personal Contribution
+This was a **collaborative project**. Individual written codes included:
+- Implementing the **Crossover algorithms** (including Proposed Crossover) for GA.  
 - Writing **PSO pipeline functions** (initialization, velocity/position update, fitness evaluation).  
 
 ---
@@ -22,4 +22,3 @@ This was a **collaborative project**. My part included:
 ## ⚡ Requirements
 - C++11 or higher  
 - Standard Template Library (STL)  
-- (Optional) `gnuplot` or similar tool for plotting results  
